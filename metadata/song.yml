@@ -3,15 +3,25 @@ title: 'The Listening Bog'
 speed: 6
 bpm: 0x5a
 orderList:
-  - 0x00
-  - 0x01
-  - 0x02
-  - 0x03
-  - 0x04
-  - 0x03
-  - 0x04
-  - 0x05
-  - 0x06
+  - 0x00 # Threshold
+  - 0x01 # First call
+  - 0x02 # Answer in the reeds
+  - 0x03 # Pulse underfoot
+  - 0x04 # First crossing
+  - 0x03 # Return to the pulse
+  - 0x04 # The crossing feels familiar
+  - 0x05 # Listening chamber
+  - 0x06 # The call doubles
+  - 0x07 # The bog answers fully
+  - 0x06 # The answer thins
+  - 0x07 # Full current
+  - 0x04 # Recognition
+  - 0x08 # Withdrawal
+  - 0x09 # Fragments in the reeds
+  - 0x08 # Last echo
+#  - 0x0A # Coda gathers
+#  - 0x0B # Final flourish and resolution
+
 instruments:
   - id: 0x01
     source: 'st01'
