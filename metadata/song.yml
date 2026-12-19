@@ -19,9 +19,8 @@ orderList:
   - 0x08 # Withdrawal
   - 0x09 # Fragments in the reeds
   - 0x08 # Last echo
-#  - 0x0A # Coda gathers
-#  - 0x0B # Final flourish and resolution
-
+  #- 0x0A # Coda gathers
+  #- 0x0B # Final flourish and resolution
 instruments:
   - id: 0x01
     source: 'st01'
@@ -65,5 +64,15 @@ instruments:
     name: 'ST-01/Shaker'
     finetune: 0
     volume: 0x10
+  - id: 0x09
+    source: 'st01'
+    name: 'ST-01/BassDrum4'
+    finetune: 0
+    volume: 0x18
+  - id: 0x0a
+    source: 'st01'
+    name: 'ST-01/Snare4'
+    finetune: 0
+    volume: 0x18
 ...
 # vim: set filetype=yaml
